@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-25T15:52:28.481695",
+  "by_employee": [
+    {
+      "employee": "Alice Johnson",
+      "team": "Engineering",
+      "requests": 2,
+      "total_days": 14,
+      "avg_days": 7.0
+    },
+    {
+      "employee": "Bob Smith",
+      "team": "Marketing",
+      "requests": 2,
+      "total_days": 20,
+      "avg_days": 10.0
+    },
+    {
+      "employee": "Carol White",
+      "team": "Engineering",
+      "requests": 1,
+      "total_days": 7,
+      "avg_days": 7.0
+    },
+    {
+      "employee": "David Brown",
+      "team": "HR",
+      "requests": 1,
+      "total_days": 5,
+      "avg_days": 5.0
+    },
+    {
+      "employee": "Eve Davis",
+      "team": "Marketing",
+      "requests": 1,
+      "total_days": 16,
+      "avg_days": 16.0
+    },
+    {
+      "employee": "Frank Miller",
+      "team": "Engineering",
+      "requests": 1,
+      "total_days": 7,
+      "avg_days": 7.0
+    },
+    {
+      "employee": "Grace Wilson",
+      "team": "HR",
+      "requests": 1,
+      "total_days": 10,
+      "avg_days": 10.0
+    },
+    {
+      "employee": "Henry Moore",
+      "team": "Engineering",
+      "requests": 1,
+      "total_days": 14,
+      "avg_days": 14.0
+    },
+    {
+      "employee": "Ivy Taylor",
+      "team": "Marketing",
+      "requests": 1,
+      "total_days": 10,
+      "avg_days": 10.0
+    },
+    {
+      "employee": "Jack Anderson",
+      "team": "HR",
+      "requests": 1,
+      "total_days": 7,
+      "avg_days": 7.0
+    }
+  ],
+  "by_team": [
+    {
+      "team": "Engineering",
+      "requests": 5,
+      "total_days": 42
+    },
+    {
+      "team": "HR",
+      "requests": 3,
+      "total_days": 22
+    },
+    {
+      "team": "Marketing",
+      "requests": 4,
+      "total_days": 46
+    }
+  ]
+}

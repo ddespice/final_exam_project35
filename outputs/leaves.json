@@ -1,0 +1,91 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-05-25T15:52:28.467073",
+  "total": 12,
+  "leaves": [
+    {
+      "employee": "Alice Johnson",
+      "team": "Engineering",
+      "start": "2024-01-15",
+      "end": "2024-01-20",
+      "approved": true
+    },
+    {
+      "employee": "Bob Smith",
+      "team": "Marketing",
+      "start": "2024-02-01",
+      "end": "2024-02-10",
+      "approved": true
+    },
+    {
+      "employee": "Carol White",
+      "team": "Engineering",
+      "start": "2024-03-05",
+      "end": "2024-03-12",
+      "approved": false
+    },
+    {
+      "employee": "David Brown",
+      "team": "HR",
+      "start": "2024-04-10",
+      "end": "2024-04-15",
+      "approved": true
+    },
+    {
+      "employee": "Eve Davis",
+      "team": "Marketing",
+      "start": "2024-05-20",
+      "end": "2024-06-05",
+      "approved": true
+    },
+    {
+      "employee": "Frank Miller",
+      "team": "Engineering",
+      "start": "2024-06-01",
+      "end": "2024-06-08",
+      "approved": true
+    },
+    {
+      "employee": "Grace Wilson",
+      "team": "HR",
+      "start": "2024-07-15",
+      "end": "2024-07-25",
+      "approved": false
+    },
+    {
+      "employee": "Henry Moore",
+      "team": "Engineering",
+      "start": "2024-08-01",
+      "end": "2024-08-15",
+      "approved": true
+    },
+    {
+      "employee": "Ivy Taylor",
+      "team": "Marketing",
+      "start": "2024-09-10",
+      "end": "2024-09-20",
+      "approved": true
+    },
+    {
+      "employee": "Jack Anderson",
+      "team": "HR",
+      "start": "2024-10-05",
+      "end": "2024-10-12",
+      "approved": true
+    },
+    {
+      "employee": "Alice Johnson",
+      "team": "Engineering",
+      "start": "2024-11-01",
+      "end": "2024-11-10",
+      "approved": true
+    },
+    {
+      "employee": "Bob Smith",
+      "team": "Marketing",
+      "start": "2024-12-20",
+      "end": "2024-12-31",
+      "approved": true
+    }
+  ]
+}
